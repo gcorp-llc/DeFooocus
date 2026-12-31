@@ -1,0 +1,6 @@
+# DeFooocus limits for Google Colab (Python 3.12, CUDA 12.x, Tesla T4)
+# NumPy 1.26.4 must stay paired with CuPy 13.x. CuPy 14.x needs NumPy >= 2.0.
+numpy==1.26.4
+scipy==1.14.0
+cupy-cuda12x==13.3.0
+pygit2==1.15.1
